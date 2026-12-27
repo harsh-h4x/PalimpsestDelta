@@ -1,11 +1,6 @@
 # PalimpsestDelta
 
-**Record what changed, not what you assume changed.**
-
-PalimpsestDelta is a dependency-free Python library and CLI for comparing two
-local JSON record snapshots using stable, unique string identifiers. Useful for
-research archives, data-quality audits, incident record reconstruction and
-reproducible change reviews. It never fetches or interrogates online systems.
+A dependency-free Python library and CLI for comparing two supplied JSON snapshots by stable record ID. Reports added, removed, changed and unchanged records, field differences and evidence hashes. Intended for research archives and data-quality review; offline only.
 
 ## Quick start
 
