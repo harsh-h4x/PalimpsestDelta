@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "palimpsestdelta"
+version = "0.1.0"
+description = "Offline, reproducible JSON record revision comparisons"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Harsh Sharma"}]
+dependencies = []
+keywords = ["json", "data-quality", "provenance", "reproducibility", "diff"]
+
+[project.scripts]
+palimpsestdelta = "palimpsestdelta.cli:main"
+
+[project.urls]
+Repository = "https://github.com/harsh-h4x/PalimpsestDelta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

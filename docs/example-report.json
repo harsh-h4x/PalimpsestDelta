@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id_field": "id",
+  "before": {
+    "sha256": "91adb84c41fb057e3e33a5c2d66a2853900249cdd1ede53457f58b9e998efffc",
+    "records": 3
+  },
+  "after": {
+    "sha256": "fe998fde866fdfca6dbcd650f45e9bb7480032a46c7a23fe62879b07a3d341b3",
+    "records": 3
+  },
+  "counts": {
+    "added": 1,
+    "removed": 1,
+    "changed": 1,
+    "unchanged": 1
+  },
+  "records": [
+    {
+      "id_sha256": "a3041fe7a67c4520832e94c0d9e9a2e33b645b3c0b492ddf813fc80272e5e991",
+      "operation": "changed",
+      "before_sha256": "850d4414444cd12cbdfbb9f10add2b10359e698444b3cfcdf1faf9a195a5ecb0",
+      "after_sha256": "1ad88db49e18cd2e6776f1293358f4023d413d5f73681fff8e07042c87b9dbf8",
+      "fields": [
+        {
+          "path": "/details/start",
+          "operation": "changed",
+          "before_sha256": "34667b96e1c9ba988bc824f029d980fc6b88e47d8454b4afd93a06ff0db426b3",
+          "after_sha256": "c0f67ad12561fa019513139a54e6128c9a084da874570ebbeb447182b443da0f"
+        },
+        {
+          "path": "/regions",
+          "operation": "changed",
+          "before_sha256": "e18f9743eb0e19cde3c448e3d0ae39ace84832d94316e0bf03b52432ea8bbdfc",
+          "after_sha256": "6ccc8e67236dff9292a76776d196fadd64ad8b9789cba5b05c5f98cf94f654fa"
+        },
+        {
+          "path": "/status",
+          "operation": "changed",
+          "before_sha256": "35ff74aeea25311f4fe759a6b762c8cd41a79adb23dd5615b92cf215175a63e5",
+          "after_sha256": "02e31f51aa8b1b6a622c4f7c30fab328d711cad4c9da74b9965ada8aa15d9df2"
+        }
+      ]
+    },
+    {
+      "id_sha256": "5ac2bb302a7bf4aea046eb5867c2540fb56c21edb2cfae886fdf59b2fb46d1fd",
+      "operation": "removed",
+      "before_sha256": "023a0485e9db3659e4b988a3bbc70c03ccdbd063ab102292b4ab99ad70336048",
+      "after_sha256": null,
+      "fields": []
+    },
+    {
+      "id_sha256": "96279eac346a982333b159c2cfbc7a781da031cbccf8116794cf09ad34a00ad7",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "d8bbd008b9674b289194c72bb8c51a14f3616f76c084acbfe5711a53d809215c",
+      "fields": []
+    }
+  ]
+}

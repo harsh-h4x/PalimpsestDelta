@@ -1,0 +1,5 @@
+[
+  {"id":"incident-a","status":"open","regions":["north"],"details":{"start":"10:15"}},
+  {"id":"incident-b","status":"closed"},
+  {"id":"incident-c","status":"open"}
+]
